@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/layout.css">
-    <title>Dashboard — Bank Sampah</title>
+    <title>Dashboard — HijauKu</title>
 
     <style>
         :root {
@@ -35,7 +35,7 @@
             overflow-x: hidden;
         }
 
-        
+
         .hero-banner {
             background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 45%, #388E3C 75%, #00695C 100%);
             border-radius: 28px;
@@ -141,7 +141,7 @@
             opacity: 0.22;
         }
 
-        
+
         .card-custom {
             border: none;
             border-radius: 24px;
@@ -155,7 +155,7 @@
             box-shadow: 0 12px 36px rgba(0, 0, 0, 0.1);
         }
 
-        
+
         .section-label {
             font-size: 11px;
             font-weight: 700;
@@ -165,7 +165,7 @@
             margin-bottom: 4px;
         }
 
-        
+
         .eco-stat-card {
             border-radius: 20px;
             padding: 20px 22px;
@@ -232,7 +232,7 @@
             margin-top: 6px;
         }
 
-        
+
         .activity-header-icon {
             width: 44px;
             height: 44px;
@@ -284,7 +284,7 @@
             transition: width 1s ease;
         }
 
-        
+
         .contrib-chart {
             display: flex;
             justify-content: space-between;
@@ -360,7 +360,7 @@
             text-align: center;
         }
 
-        
+
         .goal-row {
             background: var(--bg-light);
             border-radius: 14px;
@@ -393,7 +393,7 @@
             color: var(--primary);
         }
 
-        
+
         .balance-box {
             border-radius: 20px;
             padding: 22px 24px;
@@ -479,7 +479,7 @@
             transform: translateY(-1px);
         }
 
-        
+
         .news-img {
             width: 100%;
             height: 200px;
@@ -528,7 +528,7 @@
             color: white;
         }
 
-        
+
         .table thead th {
             font-size: 11px;
             font-weight: 700;
@@ -627,7 +627,7 @@
             color: var(--primary) !important;
         }
 
-        
+
         .eco-impact-mini {
             background: linear-gradient(135deg, #E8F5E9, #F1F8E9);
             border-radius: 18px;
@@ -699,7 +699,7 @@
             border-radius: 6px;
         }
 
-        
+
         .streak-box {
             background: linear-gradient(135deg, #FFF8E1, #FFF3CD);
             border-radius: 18px;
@@ -788,7 +788,7 @@
             color: var(--primary);
         }
 
-        
+
         @keyframes fadeUp {
             from {
                 opacity: 0;
@@ -821,479 +821,477 @@
 
 <body>
     <nav class="navbar navbar-expand-lg bg-white px-4 shadow-sm fixed-top bs-navbar">
-    <div class="container-fluid">
+        <div class="container-fluid">
 
-        
-        <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
-            <div
-                style="width:34px;height:34px;background:linear-gradient(135deg,#6c63ff,#2E7D32);border-radius:10px;display:flex;align-items:center;justify-content:center;">
-                <i class="bi bi-recycle text-white" style="font-size:17px;"></i>
+
+            <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+                <div
+                    style="width:34px;height:34px;background:linear-gradient(135deg,#6c63ff,#2E7D32);border-radius:10px;display:flex;align-items:center;justify-content:center;">
+                    <i class="bi bi-recycle text-white" style="font-size:17px;"></i>
+                </div>
+                <span class="fw-bold" style="font-size:16px;color:#1e293b;">HijauKu</span>
+            </a>
+
+
+            <div class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link text-muted fw-semibold " href="deposit.html">Setor Sampah</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-muted fw-semibold " href="exchange.html">Tukar Poin</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-muted fw-semibold " href="withdraw.html">Tarik Dana</a>
+                    </li>
+                </ul>
             </div>
-            <span class="fw-bold" style="font-size:16px;color:#1e293b;">Bank Sampah</span>
+
+
+            <div class="d-flex align-items-center gap-3">
+
+
+                <div class="search-box">
+                    <i class="bi bi-search"></i>
+                    <input type="text" placeholder="Search">
+                </div>
+
+
+                <button class="notif-btn">
+                    <i class="bi bi-bell"></i>
+                </button>
+
+
+                <div class="d-flex align-items-center gap-2">
+
+                    <div class="avatar-circle" style="overflow:hidden;padding:0;"><img
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=76&h=76&fit=crop&crop=face"
+                            alt="Matt Shadows" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div>
+
+                    <div>
+                        <div class="fw-bold" style="font-size:13px;line-height:1.2;">Matt Shadows</div>
+                        <div class="text-muted" style="font-size:11px;">Joined 3 Months ago</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <div class="sidebar">
+
+        <a href="dashboard.html" class="icon active" title="Dashboard">
+            <i class="bi bi-house-fill"></i>
         </a>
 
-        
-        <div class="collapse navbar-collapse justify-content-center">
-            <ul class="navbar-nav gap-4">
-                <li class="nav-item">
-                    <a class="nav-link text-muted fw-semibold "
-                        href="deposit.html">Setor Sampah</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link text-muted fw-semibold "
-                        href="exchange.html">Tukar Poin</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link text-muted fw-semibold "
-                        href="withdraw.html">Tarik Dana</a>
-                </li>
-            </ul>
-        </div>
+        <a href="komunitas.html" class="icon " title="Komunitas">
+            <i class="bi bi-people-fill"></i>
+        </a>
 
-        
-        <div class="d-flex align-items-center gap-3">
+        <a href="berita.html" class="icon " title="Berita">
+            <i class="bi bi-newspaper"></i>
+        </a>
 
-            
-            <div class="search-box">
-                <i class="bi bi-search"></i>
-                <input type="text" placeholder="Search">
-            </div>
+        <div class="sidebar-spacer"></div>
 
-            
-            <button class="notif-btn">
-                <i class="bi bi-bell"></i>
-            </button>
+        <a href="settings.html" class="icon " title="Pengaturan">
+            <i class="bi bi-gear"></i>
+        </a>
 
-            
-            <div class="d-flex align-items-center gap-2">
-                
-                    <div class="avatar-circle">M</div>
-                
-                <div>
-                    <div class="fw-bold" style="font-size:13px;line-height:1.2;">Matt Shadows</div>
-                    <div class="text-muted" style="font-size:11px;">Joined 3 Months ago</div>
-                </div>
-            </div>
-
-        </div>
     </div>
-</nav>
-        <div class="sidebar">
 
-    <a href="dashboard.html" class="icon active" title="Dashboard">
-        <i class="bi bi-house-fill"></i>
-    </a>
 
-    <a href="komunitas.html" class="icon " title="Komunitas">
-        <i class="bi bi-people-fill"></i>
-    </a>
+    <div class="main-content">
 
-    <a href="berita.html" class="icon " title="Berita">
-        <i class="bi bi-newspaper"></i>
-    </a>
 
-    <div class="sidebar-spacer"></div>
+        <div class="hero-banner fade-in">
+            <div class="hero-badge">
+                <i class="bi bi-leaf-fill"></i> HijauKu Dashboard
+            </div>
+            <div class="hero-greeting">Selamat Pagi, Matt! 👋</div>
+            <div class="hero-sub">Kontribusimu hari ini membantu bumi jadi lebih hijau.</div>
 
-    <a href="settings.html" class="icon " title="Pengaturan">
-        <i class="bi bi-gear"></i>
-    </a>
-
-</div>
-
-            
-            <div class="main-content">
-
-                
-                <div class="hero-banner fade-in">
-                    <div class="hero-badge">
-                        <i class="bi bi-leaf-fill"></i> Bank Sampah Dashboard
+            <div class="hero-mini-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-icon"><i class="bi bi-tree-fill"></i></div>
+                    <div>
+                        <div class="hero-stat-val">12</div>
+                        <div class="hero-stat-lbl">Pohon Terselamatkan</div>
                     </div>
-                    <div class="hero-greeting">Selamat Pagi, Matt! 👋</div>
-                    <div class="hero-sub">Kontribusimu hari ini membantu bumi jadi lebih hijau.</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-icon"><i class="bi bi-recycle"></i></div>
+                    <div>
+                        <div class="hero-stat-val">48 kg</div>
+                        <div class="hero-stat-lbl">Sampah Didaur Ulang</div>
+                    </div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-icon"><i class="bi bi-cloud-check-fill"></i></div>
+                    <div>
+                        <div class="hero-stat-val">6.2 kg</div>
+                        <div class="hero-stat-lbl">CO₂ Dikurangi</div>
+                    </div>
+                </div>
+            </div>
 
-                    <div class="hero-mini-stats">
-                        <div class="hero-stat">
-                            <div class="hero-stat-icon"><i class="bi bi-tree-fill"></i></div>
-                            <div>
-                                <div class="hero-stat-val">12</div>
-                                <div class="hero-stat-lbl">Pohon Terselamatkan</div>
+
+            <div class="hero-tree-area">
+                <svg viewBox="0 0 120 160" width="140" height="160">
+                    <rect x="50" y="110" width="20" height="44" rx="6" fill="white" />
+                    <ellipse cx="60" cy="108" rx="38" ry="28" fill="white" />
+                    <ellipse cx="60" cy="80" rx="30" ry="24" fill="white" />
+                    <ellipse cx="60" cy="56" rx="22" ry="20" fill="white" />
+                    <ellipse cx="60" cy="36" rx="15" ry="16" fill="white" />
+                </svg>
+            </div>
+        </div>
+
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-4 fade-in">
+                <div class="eco-stat-card green">
+                    <div class="eco-icon"><i class="bi bi-recycle"></i></div>
+                    <div class="eco-stat-val">48 kg</div>
+                    <div class="eco-stat-lbl">Total Sampah Didaur Ulang</div>
+                    <div class="eco-stat-delta">↑ 18% dari bulan lalu</div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-in">
+                <div class="eco-stat-card teal">
+                    <div class="eco-icon"><i class="bi bi-tree-fill"></i></div>
+                    <div class="eco-stat-val">12</div>
+                    <div class="eco-stat-lbl">Pohon Terselamatkan</div>
+                    <div class="eco-stat-delta">↑ 4 dari bulan lalu</div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-in">
+                <div class="eco-stat-card blue">
+                    <div class="eco-icon"><i class="bi bi-wind"></i></div>
+                    <div class="eco-stat-val">6.2 kg</div>
+                    <div class="eco-stat-lbl">CO₂ Berhasil Dikurangi</div>
+                    <div class="eco-stat-delta">↑ 12% dari bulan lalu</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+
+
+            <div class="col-lg-4 fade-in">
+                <div class="card card-custom p-4 h-100">
+
+                    <div class="d-flex align-items-center gap-3 mb-2">
+                        <div class="activity-header-icon"><i class="bi bi-bar-chart-line-fill"></i></div>
+                        <div>
+                            <div class="section-label">Kontribusi Bulanan</div>
+                            <h5 class="fw-bold mb-0" style="font-size:16px;">Total Aktifitas</h5>
+                        </div>
+                        <a href="#" class="ms-auto text-primary"
+                            style="font-size:12px;font-weight:700;text-decoration:none;">Selengkapnya ›</a>
+                    </div>
+
+
+                    <div class="progress-ring-wrap">
+                        <div>
+                            <div class="big-percent">85%</div>
+                            <div class="percent-label">Terbaik bulan ini</div>
+                        </div>
+                        <div style="flex:1;">
+                            <div style="font-size:11px;color:var(--text-muted);mb-1;">Progress bulanan</div>
+                            <div class="progress-bar-eco mt-1">
+                                <div class="progress-fill" style="width:85%;"></div>
+                            </div>
+                            <div style="font-size:11px;color:var(--primary);font-weight:600;margin-top:4px;">↑
+                                Lebih baik dari bulan lalu</div>
+                        </div>
+                    </div>
+
+
+                    <div class="activity-split">
+                        <div class="activity-left">
+                            <div class="section-label mb-1">Setoran per Minggu (kg)</div>
+                            <div class="contrib-chart">
+                                <div class="contrib-col">
+                                    <div class="contrib-value">12</div>
+                                    <div class="contrib-bar" style="height:52px;"></div>
+                                    <div class="contrib-label">M1</div>
+                                </div>
+                                <div class="contrib-col">
+                                    <div class="contrib-value">19</div>
+                                    <div class="contrib-bar" style="height:82px;"></div>
+                                    <div class="contrib-label">M2</div>
+                                </div>
+                                <div class="contrib-col">
+                                    <div class="contrib-value">8</div>
+                                    <div class="contrib-bar" style="height:34px;"></div>
+                                    <div class="contrib-label">M3</div>
+                                </div>
+                                <div class="contrib-col">
+                                    <div class="contrib-value">21</div>
+                                    <div class="contrib-bar" style="height:90px;"></div>
+                                    <div class="contrib-label">M4</div>
+                                </div>
                             </div>
                         </div>
-                        <div class="hero-stat">
-                            <div class="hero-stat-icon"><i class="bi bi-recycle"></i></div>
-                            <div>
-                                <div class="hero-stat-val">48 kg</div>
-                                <div class="hero-stat-lbl">Sampah Didaur Ulang</div>
-                            </div>
+                        <div class="activity-right">
+                            <svg viewBox="0 0 64 92" width="60" height="80">
+                                <rect x="27" y="64" width="10" height="22" rx="4" fill="#6D4C41" />
+                                <ellipse cx="32" cy="62" rx="20" ry="14" fill="#2E7D32" />
+                                <ellipse cx="32" cy="46" rx="16" ry="13" fill="#388E3C" />
+                                <ellipse cx="32" cy="32" rx="12" ry="11" fill="#43A047" />
+                                <ellipse cx="32" cy="18" rx="8" ry="9" fill="#66BB6A" />
+                            </svg>
+                            <div class="tree-label">Pohon<br>Kamu</div>
                         </div>
-                        <div class="hero-stat">
-                            <div class="hero-stat-icon"><i class="bi bi-cloud-check-fill"></i></div>
-                            <div>
-                                <div class="hero-stat-val">6.2 kg</div>
-                                <div class="hero-stat-lbl">CO₂ Dikurangi</div>
+                    </div>
+
+
+                    <div class="d-flex flex-column gap-2 mt-2">
+                        <div class="goal-row">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="goal-row-icon"><i class="bi bi-trophy-fill"></i></div>
+                                <span>Goals Bulanan</span>
+                            </div>
+                            <i class="bi bi-chevron-right text-muted" style="font-size:12px;"></i>
+                        </div>
+                        <div class="goal-row">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="goal-row-icon"><i class="bi bi-calendar2-check-fill"></i></div>
+                                <span>Rencana Bulanan</span>
+                            </div>
+                            <i class="bi bi-chevron-right text-muted" style="font-size:12px;"></i>
+                        </div>
+                    </div>
+
+
+                    <div class="eco-impact-mini">
+                        <div class="eco-impact-title">
+                            <i class="bi bi-globe-americas"></i> Dampak Lingkunganmu
+                        </div>
+                        <div class="eco-impact-row">
+                            <div class="eco-impact-item">
+                                <div class="eco-impact-icon" style="background:#E8F5E9;color:#2E7D32;"><i
+                                        class="bi bi-tree-fill"></i></div>
+                                <div style="flex:1;min-width:0;">
+                                    <div class="eco-impact-label">Pohon Terselamatkan</div>
+                                    <div class="eco-impact-val">12 Pohon</div>
+                                    <div class="eco-bar-wrap mt-1">
+                                        <div class="eco-bar-fill" style="width:60%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="eco-impact-item">
+                                <div class="eco-impact-icon" style="background:#E3F2FD;color:#1565C0;"><i
+                                        class="bi bi-wind"></i></div>
+                                <div style="flex:1;min-width:0;">
+                                    <div class="eco-impact-label">CO₂ Dikurangi</div>
+                                    <div class="eco-impact-val">6.2 kg</div>
+                                    <div class="eco-bar-wrap mt-1">
+                                        <div class="eco-bar-fill"
+                                            style="width:42%;background:linear-gradient(90deg,#1565C0,#42A5F5);">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="eco-impact-item">
+                                <div class="eco-impact-icon" style="background:#E0F7FA;color:#00695C;"><i
+                                        class="bi bi-recycle"></i></div>
+                                <div style="flex:1;min-width:0;">
+                                    <div class="eco-impact-label">Total Sampah Didaur Ulang</div>
+                                    <div class="eco-impact-val">48 kg</div>
+                                    <div class="eco-bar-wrap mt-1">
+                                        <div class="eco-bar-fill"
+                                            style="width:80%;background:linear-gradient(90deg,#00695C,#26A69A);">
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    
-                    <div class="hero-tree-area">
-                        <svg viewBox="0 0 120 160" width="140" height="160">
-                            <rect x="50" y="110" width="20" height="44" rx="6" fill="white" />
-                            <ellipse cx="60" cy="108" rx="38" ry="28" fill="white" />
-                            <ellipse cx="60" cy="80" rx="30" ry="24" fill="white" />
-                            <ellipse cx="60" cy="56" rx="22" ry="20" fill="white" />
-                            <ellipse cx="60" cy="36" rx="15" ry="16" fill="white" />
-                        </svg>
+
+                    <div class="streak-box">
+                        <div class="streak-flame">🔥</div>
+                        <div>
+                            <div class="streak-count">7</div>
+                            <div class="streak-label">Hari Berturut-turut</div>
+                        </div>
+                        <div class="streak-days">
+                            <div class="streak-dot active"></div>
+                            <div class="streak-dot active"></div>
+                            <div class="streak-dot active"></div>
+                            <div class="streak-dot active"></div>
+                            <div class="streak-dot active"></div>
+                            <div class="streak-dot active"></div>
+                            <div class="streak-dot active"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="col-lg-8">
+
+
+                <div class="tip-banner fade-in">
+                    <div class="tip-icon"><i class="bi bi-lightbulb-fill"></i></div>
+                    <div class="tip-text">
+                        <strong>Tahukah kamu?</strong> Mendaur ulang 1 kg plastik dapat mengurangi emisi CO₂
+                        hingga 1.5 kg!
+                        Teruslah berkontribusi untuk bumi yang lebih baik. 🌍
                     </div>
                 </div>
 
-                
-                <div class="row g-3 mb-4">
-                    <div class="col-md-4 fade-in">
-                        <div class="eco-stat-card green">
-                            <div class="eco-icon"><i class="bi bi-recycle"></i></div>
-                            <div class="eco-stat-val">48 kg</div>
-                            <div class="eco-stat-lbl">Total Sampah Didaur Ulang</div>
-                            <div class="eco-stat-delta">↑ 18% dari bulan lalu</div>
+
+                <div class="card card-custom p-4 mb-4 fade-in">
+                    <div class="section-label">Saldo Saya</div>
+                    <h5 class="fw-bold mt-1 mb-1">Balance Overview</h5>
+                    <small class="text-muted" style="font-size:12px;">Tukarkan poin atau tarik dana Anda kapan
+                        saja</small>
+
+                    <div class="row mt-3 g-3">
+                        <div class="col-md-6">
+                            <div class="balance-box points">
+                                <div class="balance-box-icon"><i class="bi bi-star-fill"></i></div>
+                                <div class="balance-lbl">Total Poin Anda</div>
+                                <div class="balance-val">200 Pts</div>
+                                <a href="exchange.html" class="btn-balance mt-2">
+                                    <i class="bi bi-arrow-left-right me-1"></i> Tukar Poin
+                                </a>
+                            </div>
                         </div>
-                    </div>
-                    <div class="col-md-4 fade-in">
-                        <div class="eco-stat-card teal">
-                            <div class="eco-icon"><i class="bi bi-tree-fill"></i></div>
-                            <div class="eco-stat-val">12</div>
-                            <div class="eco-stat-lbl">Pohon Terselamatkan</div>
-                            <div class="eco-stat-delta">↑ 4 dari bulan lalu</div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 fade-in">
-                        <div class="eco-stat-card blue">
-                            <div class="eco-icon"><i class="bi bi-wind"></i></div>
-                            <div class="eco-stat-val">6.2 kg</div>
-                            <div class="eco-stat-lbl">CO₂ Berhasil Dikurangi</div>
-                            <div class="eco-stat-delta">↑ 12% dari bulan lalu</div>
+                        <div class="col-md-6">
+                            <div class="balance-box money">
+                                <div class="balance-box-icon"><i class="bi bi-wallet2"></i></div>
+                                <div class="balance-lbl">Saldo Uang Anda</div>
+                                <div class="balance-val">Rp 200.000</div>
+                                <a href="withdraw.html" class="btn-balance mt-2">
+                                    <i class="bi bi-bank me-1"></i> Tarik Dana
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="row g-4">
 
-                    
-                    <div class="col-lg-4 fade-in">
-                        <div class="card card-custom p-4 h-100">
-
-                            <div class="d-flex align-items-center gap-3 mb-2">
-                                <div class="activity-header-icon"><i class="bi bi-bar-chart-line-fill"></i></div>
-                                <div>
-                                    <div class="section-label">Kontribusi Bulanan</div>
-                                    <h5 class="fw-bold mb-0" style="font-size:16px;">Total Aktifitas</h5>
-                                </div>
-                                <a href="#" class="ms-auto text-primary"
-                                    style="font-size:12px;font-weight:700;text-decoration:none;">Selengkapnya ›</a>
-                            </div>
-
-                            
-                            <div class="progress-ring-wrap">
-                                <div>
-                                    <div class="big-percent">85%</div>
-                                    <div class="percent-label">Terbaik bulan ini</div>
-                                </div>
-                                <div style="flex:1;">
-                                    <div style="font-size:11px;color:var(--text-muted);mb-1;">Progress bulanan</div>
-                                    <div class="progress-bar-eco mt-1">
-                                        <div class="progress-fill" style="width:85%;"></div>
-                                    </div>
-                                    <div style="font-size:11px;color:var(--primary);font-weight:600;margin-top:4px;">↑
-                                        Lebih baik dari bulan lalu</div>
-                                </div>
-                            </div>
-
-                            
-                            <div class="activity-split">
-                                <div class="activity-left">
-                                    <div class="section-label mb-1">Setoran per Minggu (kg)</div>
-                                    <div class="contrib-chart">
-                                        <div class="contrib-col">
-                                            <div class="contrib-value">12</div>
-                                            <div class="contrib-bar" style="height:52px;"></div>
-                                            <div class="contrib-label">M1</div>
-                                        </div>
-                                        <div class="contrib-col">
-                                            <div class="contrib-value">19</div>
-                                            <div class="contrib-bar" style="height:82px;"></div>
-                                            <div class="contrib-label">M2</div>
-                                        </div>
-                                        <div class="contrib-col">
-                                            <div class="contrib-value">8</div>
-                                            <div class="contrib-bar" style="height:34px;"></div>
-                                            <div class="contrib-label">M3</div>
-                                        </div>
-                                        <div class="contrib-col">
-                                            <div class="contrib-value">21</div>
-                                            <div class="contrib-bar" style="height:90px;"></div>
-                                            <div class="contrib-label">M4</div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="activity-right">
-                                    <svg viewBox="0 0 64 92" width="60" height="80">
-                                        <rect x="27" y="64" width="10" height="22" rx="4" fill="#6D4C41" />
-                                        <ellipse cx="32" cy="62" rx="20" ry="14" fill="#2E7D32" />
-                                        <ellipse cx="32" cy="46" rx="16" ry="13" fill="#388E3C" />
-                                        <ellipse cx="32" cy="32" rx="12" ry="11" fill="#43A047" />
-                                        <ellipse cx="32" cy="18" rx="8" ry="9" fill="#66BB6A" />
-                                    </svg>
-                                    <div class="tree-label">Pohon<br>Kamu</div>
-                                </div>
-                            </div>
-
-                            
-                            <div class="d-flex flex-column gap-2 mt-2">
-                                <div class="goal-row">
-                                    <div class="d-flex align-items-center gap-2">
-                                        <div class="goal-row-icon"><i class="bi bi-trophy-fill"></i></div>
-                                        <span>Goals Bulanan</span>
-                                    </div>
-                                    <i class="bi bi-chevron-right text-muted" style="font-size:12px;"></i>
-                                </div>
-                                <div class="goal-row">
-                                    <div class="d-flex align-items-center gap-2">
-                                        <div class="goal-row-icon"><i class="bi bi-calendar2-check-fill"></i></div>
-                                        <span>Rencana Bulanan</span>
-                                    </div>
-                                    <i class="bi bi-chevron-right text-muted" style="font-size:12px;"></i>
-                                </div>
-                            </div>
-
-                            
-                            <div class="eco-impact-mini">
-                                <div class="eco-impact-title">
-                                    <i class="bi bi-globe-americas"></i> Dampak Lingkunganmu
-                                </div>
-                                <div class="eco-impact-row">
-                                    <div class="eco-impact-item">
-                                        <div class="eco-impact-icon" style="background:#E8F5E9;color:#2E7D32;"><i
-                                                class="bi bi-tree-fill"></i></div>
-                                        <div style="flex:1;min-width:0;">
-                                            <div class="eco-impact-label">Pohon Terselamatkan</div>
-                                            <div class="eco-impact-val">12 Pohon</div>
-                                            <div class="eco-bar-wrap mt-1">
-                                                <div class="eco-bar-fill" style="width:60%;"></div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="eco-impact-item">
-                                        <div class="eco-impact-icon" style="background:#E3F2FD;color:#1565C0;"><i
-                                                class="bi bi-wind"></i></div>
-                                        <div style="flex:1;min-width:0;">
-                                            <div class="eco-impact-label">CO₂ Dikurangi</div>
-                                            <div class="eco-impact-val">6.2 kg</div>
-                                            <div class="eco-bar-wrap mt-1">
-                                                <div class="eco-bar-fill"
-                                                    style="width:42%;background:linear-gradient(90deg,#1565C0,#42A5F5);">
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="eco-impact-item">
-                                        <div class="eco-impact-icon" style="background:#E0F7FA;color:#00695C;"><i
-                                                class="bi bi-recycle"></i></div>
-                                        <div style="flex:1;min-width:0;">
-                                            <div class="eco-impact-label">Total Sampah Didaur Ulang</div>
-                                            <div class="eco-impact-val">48 kg</div>
-                                            <div class="eco-bar-wrap mt-1">
-                                                <div class="eco-bar-fill"
-                                                    style="width:80%;background:linear-gradient(90deg,#00695C,#26A69A);">
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            
-                            <div class="streak-box">
-                                <div class="streak-flame">🔥</div>
-                                <div>
-                                    <div class="streak-count">7</div>
-                                    <div class="streak-label">Hari Berturut-turut</div>
-                                </div>
-                                <div class="streak-days">
-                                    <div class="streak-dot active"></div>
-                                    <div class="streak-dot active"></div>
-                                    <div class="streak-dot active"></div>
-                                    <div class="streak-dot active"></div>
-                                    <div class="streak-dot active"></div>
-                                    <div class="streak-dot active"></div>
-                                    <div class="streak-dot active"></div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-8">
-
-                        
-                        <div class="tip-banner fade-in">
-                            <div class="tip-icon"><i class="bi bi-lightbulb-fill"></i></div>
-                            <div class="tip-text">
-                                <strong>Tahukah kamu?</strong> Mendaur ulang 1 kg plastik dapat mengurangi emisi CO₂
-                                hingga 1.5 kg!
-                                Teruslah berkontribusi untuk bumi yang lebih baik. 🌍
-                            </div>
-                        </div>
-
-                        
-                        <div class="card card-custom p-4 mb-4 fade-in">
-                            <div class="section-label">Saldo Saya</div>
-                            <h5 class="fw-bold mt-1 mb-1">Balance Overview</h5>
-                            <small class="text-muted" style="font-size:12px;">Tukarkan poin atau tarik dana Anda kapan
-                                saja</small>
-
-                            <div class="row mt-3 g-3">
-                                <div class="col-md-6">
-                                    <div class="balance-box points">
-                                        <div class="balance-box-icon"><i class="bi bi-star-fill"></i></div>
-                                        <div class="balance-lbl">Total Poin Anda</div>
-                                        <div class="balance-val">200 Pts</div>
-                                        <a href="exchange.html" class="btn-balance mt-2">
-                                            <i class="bi bi-arrow-left-right me-1"></i> Tukar Poin
-                                        </a>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="balance-box money">
-                                        <div class="balance-box-icon"><i class="bi bi-wallet2"></i></div>
-                                        <div class="balance-lbl">Saldo Uang Anda</div>
-                                        <div class="balance-val">Rp 200.000</div>
-                                        <a href="withdraw.html" class="btn-balance mt-2">
-                                            <i class="bi bi-bank me-1"></i> Tarik Dana
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        
-                        <div class="card card-custom p-4 fade-in">
-                            <div class="d-flex justify-content-between align-items-center mb-3">
-                                <div>
-                                    <div class="section-label">Berita Hijau</div>
-                                    <h5 class="fw-bold mb-0" style="font-size:16px;">Berita Terpopuler</h5>
-                                </div>
-                                <a href="#" class="text-primary"
-                                    style="font-size:12px;font-weight:700;text-decoration:none;">Lihat Semua ›</a>
-                            </div>
-
-                            <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231"
-                                class="news-img mb-3">
-
-                            <div class="news-tag mb-2">
-                                <i class="bi bi-people-fill"></i> Komunitas
-                            </div>
-                            <div class="news-title">Pusat Daur Ulang Baru Dibuka di Bandung</div>
-                            <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin-bottom:14px;">
-                                Warga kini dapat membawa e-waste mulai Senin depan. Ini menjadi langkah besar
-                                bagi gerakan peduli lingkungan di kota Bandung.
-                            </p>
-                            <a href="#" class="btn-read-more">
-                                Baca Selengkapnya <i class="bi bi-arrow-right"></i>
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-                
-                <div class="card card-custom p-4 mt-4 fade-in">
+                <div class="card card-custom p-4 fade-in">
                     <div class="d-flex justify-content-between align-items-center mb-3">
                         <div>
-                            <div class="section-label">Riwayat</div>
-                            <h5 class="fw-bold mb-0" style="font-size:16px;">Aktifitas Terbaru</h5>
-                            <small class="text-muted" style="font-size:12px;">Pantau setiap kontribusi lingkungan
-                                Anda</small>
+                            <div class="section-label">Berita Hijau</div>
+                            <h5 class="fw-bold mb-0" style="font-size:16px;">Berita Terpopuler</h5>
                         </div>
-                        <button class="history-btn">
-                            <i class="bi bi-clock-history"></i> Lihat Semua
-                        </button>
+                        <a href="#" class="text-primary"
+                            style="font-size:12px;font-weight:700;text-decoration:none;">Lihat Semua ›</a>
                     </div>
 
-                    <div class="table-responsive">
-                        <table class="table mb-0">
-                            <thead>
-                                <tr>
-                                    <th>Aktivitas</th>
-                                    <th>Tanggal</th>
-                                    <th>Tipe</th>
-                                    <th>Dampak CO₂</th>
-                                    <th>Poin</th>
-                                    <th>Uang</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex align-items-center gap-2">
-                                            <span class="activity-icon-cell" style="background:#E8F5E9;color:#2E7D32;">
-                                                <i class="bi bi-recycle"></i>
-                                            </span>
-                                            <div>
-                                                <div class="activity-name">Donasi Plastik</div>
-                                                <div class="activity-date">3.2 kg plastik botol</div>
-                                            </div>
-                                        </div>
-                                    </td>
-                                    <td style="font-size:13px;">28 Des 2025</td>
-                                    <td><span class="badge-soft badge-green">Recycling</span></td>
-                                    <td style="font-size:13px;color:#2E7D32;font-weight:600;">-4.8 kg CO₂</td>
-                                    <td style="font-size:13px;" class="text-success fw-bold">+200</td>
-                                    <td style="font-size:13px;font-weight:600;">Rp 20.000</td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex align-items-center gap-2">
-                                            <span class="activity-icon-cell" style="background:#FFF3E0;color:#E65100;">
-                                                <i class="bi bi-arrow-left-right"></i>
-                                            </span>
-                                            <div>
-                                                <div class="activity-name">Grocery Rewards</div>
-                                                <div class="activity-date">Tukar poin belanja</div>
-                                            </div>
-                                        </div>
-                                    </td>
-                                    <td style="font-size:13px;">27 Des 2025</td>
-                                    <td><span class="badge-soft badge-orange">Exchange</span></td>
-                                    <td style="font-size:13px;color:var(--text-muted);">—</td>
-                                    <td style="font-size:13px;" class="text-danger fw-bold">-50</td>
-                                    <td style="font-size:13px;">Rp 0</td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex align-items-center gap-2">
-                                            <span class="activity-icon-cell" style="background:#F3E8FF;color:#7C3AED;">
-                                                <i class="bi bi-bank"></i>
-                                            </span>
-                                            <div>
-                                                <div class="activity-name">Penarikan Dana</div>
-                                                <div class="activity-date">Transfer ke rekening BCA</div>
-                                            </div>
-                                        </div>
-                                    </td>
-                                    <td style="font-size:13px;">25 Des 2025</td>
-                                    <td><span class="badge-soft badge-purple">Withdraw</span></td>
-                                    <td style="font-size:13px;color:var(--text-muted);">—</td>
-                                    <td style="font-size:13px;color:var(--text-muted);">0</td>
-                                    <td style="font-size:13px;font-weight:600;color:#E65100;">-Rp 50.000</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                    <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" class="news-img mb-3">
+
+                    <div class="news-tag mb-2">
+                        <i class="bi bi-people-fill"></i> Komunitas
                     </div>
+                    <div class="news-title">Pusat Daur Ulang Baru Dibuka di Bandung</div>
+                    <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin-bottom:14px;">
+                        Warga kini dapat membawa e-waste mulai Senin depan. Ini menjadi langkah besar
+                        bagi gerakan peduli lingkungan di kota Bandung.
+                    </p>
+                    <a href="#" class="btn-read-more">
+                        Baca Selengkapnya <i class="bi bi-arrow-right"></i>
+                    </a>
                 </div>
 
             </div>
+        </div>
 
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+        <div class="card card-custom p-4 mt-4 fade-in">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <div class="section-label">Riwayat</div>
+                    <h5 class="fw-bold mb-0" style="font-size:16px;">Aktifitas Terbaru</h5>
+                    <small class="text-muted" style="font-size:12px;">Pantau setiap kontribusi lingkungan
+                        Anda</small>
+                </div>
+                <button class="history-btn">
+                    <i class="bi bi-clock-history"></i> Lihat Semua
+                </button>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table mb-0">
+                    <thead>
+                        <tr>
+                            <th>Aktivitas</th>
+                            <th>Tanggal</th>
+                            <th>Tipe</th>
+                            <th>Dampak CO₂</th>
+                            <th>Poin</th>
+                            <th>Uang</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="activity-icon-cell" style="background:#E8F5E9;color:#2E7D32;">
+                                        <i class="bi bi-recycle"></i>
+                                    </span>
+                                    <div>
+                                        <div class="activity-name">Donasi Plastik</div>
+                                        <div class="activity-date">3.2 kg plastik botol</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td style="font-size:13px;">28 Des 2025</td>
+                            <td><span class="badge-soft badge-green">Recycling</span></td>
+                            <td style="font-size:13px;color:#2E7D32;font-weight:600;">-4.8 kg CO₂</td>
+                            <td style="font-size:13px;" class="text-success fw-bold">+200</td>
+                            <td style="font-size:13px;font-weight:600;">Rp 20.000</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="activity-icon-cell" style="background:#FFF3E0;color:#E65100;">
+                                        <i class="bi bi-arrow-left-right"></i>
+                                    </span>
+                                    <div>
+                                        <div class="activity-name">Grocery Rewards</div>
+                                        <div class="activity-date">Tukar poin belanja</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td style="font-size:13px;">27 Des 2025</td>
+                            <td><span class="badge-soft badge-orange">Exchange</span></td>
+                            <td style="font-size:13px;color:var(--text-muted);">—</td>
+                            <td style="font-size:13px;" class="text-danger fw-bold">-50</td>
+                            <td style="font-size:13px;">Rp 0</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="activity-icon-cell" style="background:#F3E8FF;color:#7C3AED;">
+                                        <i class="bi bi-bank"></i>
+                                    </span>
+                                    <div>
+                                        <div class="activity-name">Penarikan Dana</div>
+                                        <div class="activity-date">Transfer ke rekening BCA</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td style="font-size:13px;">25 Des 2025</td>
+                            <td><span class="badge-soft badge-purple">Withdraw</span></td>
+                            <td style="font-size:13px;color:var(--text-muted);">—</td>
+                            <td style="font-size:13px;color:var(--text-muted);">0</td>
+                            <td style="font-size:13px;font-weight:600;color:#E65100;">-Rp 50.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/layout.js"></script>
 </body>
 

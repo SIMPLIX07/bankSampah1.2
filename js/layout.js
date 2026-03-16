@@ -5,13 +5,13 @@
         var sidebar = document.querySelector('.sidebar');
         if (!navbar || !sidebar) return;
 
-        
+
         var rightSide = navbar.querySelector('.d-flex.align-items-center.gap-3');
         if (rightSide) {
             rightSide.classList.add('navbar-right-profile');
         }
 
-        
+
         var navCollapse = navbar.querySelector('.collapse.navbar-collapse');
         var drawerLinksHtml = '';
         if (navCollapse) {
@@ -31,15 +31,15 @@
             });
         }
 
-        
+
         var avatarEl = rightSide ? rightSide.querySelector('.avatar-circle') : navbar.querySelector('.avatar-circle');
-        var avatarText = avatarEl ? avatarEl.textContent.trim() : '?';
+        var avatarText = avatarEl ? (avatarEl.innerHTML.trim() || '?') : '?';
         var nameEl = rightSide ? rightSide.querySelector('.fw-bold') : null;
         var profileName = nameEl ? nameEl.textContent.trim() : '';
         var subEl = nameEl ? nameEl.nextElementSibling : null;
         var profileSub = subEl ? subEl.textContent.trim() : '';
 
-        
+
         var drawer = document.createElement('div');
         drawer.className = 'nav-drawer';
         drawer.id = 'navDrawer';
@@ -60,33 +60,33 @@
             drawerLinksHtml;
         document.body.appendChild(drawer);
 
-        
+
         var drawerBackdrop = document.createElement('div');
         drawerBackdrop.className = 'nav-drawer-backdrop';
         drawerBackdrop.id = 'navDrawerBackdrop';
         document.body.appendChild(drawerBackdrop);
 
-        
+
         var sidebarBackdrop = document.createElement('div');
         sidebarBackdrop.className = 'sidebar-backdrop';
         sidebarBackdrop.id = 'sidebarBackdrop';
         document.body.appendChild(sidebarBackdrop);
 
-        
+
         var brand = navbar.querySelector('.navbar-brand');
         var hamburgerBtn = document.createElement('button');
         hamburgerBtn.className = 'nav-hamburger-btn ms-auto';
         hamburgerBtn.id = 'navDrawerToggle';
         hamburgerBtn.setAttribute('title', 'Menu');
         hamburgerBtn.innerHTML = '<i class="bi bi-list"></i>';
-        
+
         if (brand && brand.nextSibling) {
             navbar.insertBefore(hamburgerBtn, brand.nextSibling);
         } else {
             navbar.appendChild(hamburgerBtn);
         }
 
-        
+
         var sidebarBtn = document.createElement('button');
         sidebarBtn.className = 'sidebar-toggle';
         sidebarBtn.id = 'sidebarToggle';
@@ -94,7 +94,7 @@
         sidebarBtn.innerHTML = '<i class="bi bi-layout-sidebar"></i>';
         navbar.insertBefore(sidebarBtn, navbar.firstChild);
 
-        
+
         hamburgerBtn.addEventListener('click', function () {
             drawer.classList.add('open');
             drawerBackdrop.classList.add('active');
@@ -110,7 +110,7 @@
             drawerBackdrop.classList.remove('active');
         });
 
-        
+
         sidebarBtn.addEventListener('click', function () {
             sidebar.classList.toggle('sidebar-open');
             sidebarBackdrop.classList.toggle('active');
@@ -121,7 +121,7 @@
             sidebarBackdrop.classList.remove('active');
         });
 
-        
+
         window.addEventListener('resize', function () {
             if (window.innerWidth >= 992) {
                 sidebar.classList.remove('sidebar-open');

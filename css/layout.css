@@ -1,7 +1,4 @@
-/* =============================================
-   SHARED LAYOUT CSS — Navbar & Sidebar
-   Bank Sampah Project
-   ============================================= */
+
 
 :root {
     --primary: #2E7D32;
@@ -9,7 +6,7 @@
     --accent: #2F855A;
 }
 
-/* ---- NAVBAR ---- */
+
 .bs-navbar {
     z-index: 100;
     height: 68px;
@@ -94,7 +91,7 @@
     background: var(--primary-light);
 }
 
-/* ---- SIDEBAR ---- */
+
 .sidebar {
     width: 72px;
     background: #ffffff;
@@ -138,7 +135,7 @@
     box-shadow: 0 4px 14px rgba(46, 125, 50, 0.35);
 }
 
-/* Tooltip */
+
 .sidebar .icon::after {
     content: attr(title);
     position: absolute;
@@ -162,14 +159,14 @@
     flex: 1;
 }
 
-/* ---- MAIN CONTENT OFFSET ---- */
+
 .main-content {
     margin-left: 112px;
     margin-top: 90px;
     padding: 30px;
 }
 
-/* ---- SIDEBAR TOGGLE BUTTON (mobile only) ---- */
+
 .sidebar-toggle {
     display: none;
     background: none;
@@ -189,7 +186,7 @@
     color: var(--primary);
 }
 
-/* ---- NAV HAMBURGER (opens right drawer) ---- */
+
 .nav-hamburger-btn {
     display: none;
     background: none;
@@ -209,7 +206,7 @@
     background: #f0f0f0;
 }
 
-/* ---- SIDEBAR BACKDROP ---- */
+
 .sidebar-backdrop {
     display: none;
     position: fixed;
@@ -223,7 +220,7 @@
     display: block;
 }
 
-/* ---- RIGHT NAV DRAWER ---- */
+
 .nav-drawer {
     position: fixed;
     top: 0;
@@ -314,33 +311,33 @@
     font-weight: 600;
 }
 
-/* ---- MAIN CONTENT OFFSET ---- */
+
 .main-content {
     margin-left: 112px;
     margin-top: 90px;
     padding: 30px;
 }
 
-/* ---- RESPONSIVE (tablet & mobile ≤ 991px) ---- */
+
 @media (max-width: 991px) {
 
-    /* Show mobile buttons */
+    
     .sidebar-toggle,
     .nav-hamburger-btn {
         display: flex;
     }
 
-    /* Hide entire right-side navbar container (search + notif + profile) */
+    
     .bs-navbar .container-fluid>.d-flex.gap-3 {
         display: none !important;
     }
 
-    /* Hide center nav collapse */
+    
     .bs-navbar .collapse.navbar-collapse {
         display: none !important;
     }
 
-    /* Slide sidebar off-screen */
+    
     .sidebar {
         left: -100px;
         transform: translateX(-120px);

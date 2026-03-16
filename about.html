@@ -30,7 +30,7 @@
             overflow-x: hidden;
         }
 
-        /* NAV */
+        
         .landing-nav {
             position: fixed;
             top: 0;
@@ -128,7 +128,7 @@
             color: var(--primary-dark);
         }
 
-        /* LAYOUT */
+        
         .page-wrapper {
             padding-top: 100px;
             padding-bottom: 80px;
@@ -208,7 +208,7 @@
             box-shadow: 0 12px 40px rgba(0, 0, 0, 0.09);
         }
 
-        /* MISSION */
+        
         .misi-card {
             border-radius: 20px;
             padding: 32px 28px;
@@ -245,7 +245,7 @@
             margin: 0;
         }
 
-        /* STATS */
+        
         .stat-pill {
             border-radius: 20px;
             padding: 28px 20px;
@@ -278,7 +278,7 @@
             margin-bottom: 10px;
         }
 
-        /* VALUES */
+        
         .value-item {
             display: flex;
             align-items: flex-start;
@@ -338,7 +338,7 @@
             line-height: 1.6;
         }
 
-        /* TIMELINE */
+        
         .timeline {
             position: relative;
             padding-left: 32px;
@@ -397,7 +397,7 @@
             line-height: 1.6;
         }
 
-        /* TEAM */
+        
         .team-card {
             border-radius: 20px;
             padding: 28px 20px;
@@ -459,7 +459,7 @@
             color: var(--primary);
         }
 
-        /* CTA */
+        
         .cta-banner {
             background: linear-gradient(135deg, var(--primary-dark), var(--primary));
             border-radius: 24px;
@@ -516,7 +516,7 @@
             color: var(--primary-dark);
         }
 
-        /* FOOTER */
+        
         .footer {
             background: #111827;
             color: #9aa4b2;
@@ -549,7 +549,7 @@
             gap: 12px;
         }
 
-        /* ========== HAMBURGER & MOBILE MENU ========== */
+        
         .nav-hamburger {
             background: none;
             border: none;
@@ -619,7 +619,7 @@
 </head>
 
 <body>
-    <!-- ===== LANDING NAVBAR COMPONENT ===== -->
+    
     <nav class="landing-nav" id="landingNav">
         <div class="container">
             <div class="d-flex align-items-center justify-content-between">
@@ -649,7 +649,7 @@
                 </div>
             </div>
 
-            <!-- Mobile dropdown menu -->
+            
             <div class="nav-mobile-menu" id="navMobileMenu">
                 <a href="index.html#cara-kerja" class="nav-mobile-link">Cara Kerja</a>
                 <a href="index.html#jenis-sampah" class="nav-mobile-link">Jenis Sampah</a>
@@ -665,7 +665,7 @@
     <div class="page-wrapper">
         <div class="container">
 
-            <!-- Header -->
+            
             <div class="page-header mb-4">
                 <div class="header-icon"><i class="bi bi-info-circle-fill"></i></div>
                 <h1>Tentang <span style="color:var(--primary);">Bank Sampah</span></h1>
@@ -673,7 +673,7 @@
                     nilai ekonomi nyata.</p>
             </div>
 
-            <!-- Misi & Visi -->
+            
             <div class="row g-4 mb-4">
                 <div class="col-lg-5">
                     <div class="misi-card green h-100">
@@ -706,7 +706,7 @@
                 </div>
             </div>
 
-            <!-- Stats -->
+            
             <div class="card-custom p-4 mb-4">
                 <div class="section-label mb-3">Pencapaian Kami</div>
                 <div class="row g-3">
@@ -742,7 +742,7 @@
             </div>
 
             <div class="row g-4 mb-4">
-                <!-- Values -->
+                
                 <div class="col-lg-6">
                     <div class="card-custom p-4 h-100">
                         <div class="section-label">Nilai Kami</div>
@@ -783,7 +783,7 @@
                         </div>
                     </div>
                 </div>
-                <!-- Timeline -->
+                
                 <div class="col-lg-6">
                     <div class="card-custom p-4 h-100">
                         <div class="section-label">Perjalanan Kami</div>
@@ -829,7 +829,7 @@
                 </div>
             </div>
 
-            <!-- Team -->
+            
             <div class="card-custom p-4 mb-4">
                 <div class="section-label">Tim Kami</div>
                 <h5 class="fw-bold mb-1" style="font-size:20px;">Orang-orang di Balik Layar</h5>
@@ -879,7 +879,7 @@
                 </div>
             </div>
 
-            <!-- CTA -->
+            
             <div class="cta-banner">
                 <h3>Bergabunglah Bersama Kami! 🌿</h3>
                 <p>Jadilah bagian dari gerakan hijau yang nyata. Setiap kilogram sampah yang kamu setor adalah
@@ -890,7 +890,7 @@
         </div>
     </div>
 
-    <!-- Footer -->
+    
     <footer class="footer">
         <div class="container">
             <div class="row g-4">
@@ -943,7 +943,7 @@
             if (nav) nav.classList.toggle('scrolled', window.scrollY > 20);
         });
 
-        // Hamburger menu toggle
+        
         const hamburger = document.getElementById('navHamburger');
         const mobileMenu = document.getElementById('navMobileMenu');
         if (hamburger && mobileMenu) {

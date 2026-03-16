@@ -33,7 +33,7 @@
             overflow-x: hidden;
         }
 
-        /* ── PAGE HEADER ── */
+        
         .page-header {
             background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 45%, #388E3C 75%, #00695C 100%);
             border-radius: 28px;
@@ -87,7 +87,7 @@
             opacity: 0.18;
         }
 
-        /* ── FORM CARD ── */
+        
         .form-card {
             background: white;
             border-radius: 24px;
@@ -120,7 +120,7 @@
             flex-shrink: 0;
         }
 
-        /* ── WASTE TYPE CHIPS ── */
+        
         .waste-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
@@ -177,7 +177,7 @@
             padding: 2px 8px;
         }
 
-        /* ── WEIGHT SLIDER ── */
+        
         .weight-display {
             display: flex;
             align-items: flex-end;
@@ -269,7 +269,7 @@
             color: var(--primary);
         }
 
-        /* ── METHOD CARDS ── */
+        
         .method-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -324,7 +324,7 @@
             align-self: flex-start;
         }
 
-        /* ── FORM FIELDS ── */
+        
         .eco-label {
             font-size: 13px;
             font-weight: 700;
@@ -368,7 +368,7 @@
             min-height: 90px;
         }
 
-        /* ── LOCATION BANK LIST ── */
+        
         .bank-list {
             display: flex;
             flex-direction: column;
@@ -435,7 +435,7 @@
             flex-shrink: 0;
         }
 
-        /* ── SUMMARY BOX ── */
+        
         .summary-box {
             background: linear-gradient(135deg, #E8F5E9, #F1F8E9);
             border-radius: 20px;
@@ -486,7 +486,7 @@
             font-weight: 600;
         }
 
-        /* ── SUBMIT BTN ── */
+        
         .btn-submit {
             width: 100%;
             background: linear-gradient(135deg, #2E7D32, #43A047);
@@ -536,7 +536,7 @@
             color: var(--text-dark);
         }
 
-        /* ── SIDE INFO ── */
+        
         .info-box {
             background: white;
             border-radius: 20px;
@@ -611,7 +611,7 @@
             margin-top: 1px;
         }
 
-        /* ── ANIMATIONS ── */
+        
         @keyframes fadeUp {
             from { opacity: 0; transform: translateY(18px); }
             to   { opacity: 1; transform: translateY(0); }
@@ -620,7 +620,7 @@
         .fade-in:nth-child(2) { animation-delay: 0.07s; }
         .fade-in:nth-child(3) { animation-delay: 0.14s; }
 
-        /* ── LOCATION PICKUP FIELDS (hidden by default) ── */
+        
         #pickup-fields { display: none; }
         #dropoff-fields { display: block; }
     </style>
@@ -630,7 +630,7 @@
     <nav class="navbar navbar-expand-lg bg-white px-4 shadow-sm fixed-top bs-navbar">
     <div class="container-fluid">
 
-        <!-- Left Logo -->
+        
         <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
             <div
                 style="width:34px;height:34px;background:linear-gradient(135deg,#6c63ff,#2E7D32);border-radius:10px;display:flex;align-items:center;justify-content:center;">
@@ -639,39 +639,39 @@
             <span class="fw-bold" style="font-size:16px;color:#1e293b;">Bank Sampah</span>
         </a>
 
-        <!-- Center Menu -->
+        
         <div class="collapse navbar-collapse justify-content-center">
             <ul class="navbar-nav gap-4">
                 <li class="nav-item">
                     <a class="nav-link text-muted fw-semibold active-link"
-                        href="deposit.html">Deposit Trash</a>
+                        href="deposit.html">Setor Sampah</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link text-muted fw-semibold "
-                        href="exchange.html">Exchange Points</a>
+                        href="exchange.html">Tukar Poin</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link text-muted fw-semibold "
-                        href="withdraw.html">Withdraw Money</a>
+                        href="withdraw.html">Tarik Dana</a>
                 </li>
             </ul>
         </div>
 
-        <!-- Right Side -->
+        
         <div class="d-flex align-items-center gap-3">
 
-            <!-- Search -->
+            
             <div class="search-box">
                 <i class="bi bi-search"></i>
                 <input type="text" placeholder="Search">
             </div>
 
-            <!-- Notification -->
+            
             <button class="notif-btn">
                 <i class="bi bi-bell"></i>
             </button>
 
-            <!-- Profile -->
+            
             <div class="d-flex align-items-center gap-2">
                 
                     <div class="avatar-circle">M</div>
@@ -707,17 +707,17 @@
 
 </div>
 
-    <!-- Main Content -->
+    
     <div class="main-content">
 
-        <!-- ── PAGE HEADER ── -->
+        
         <div class="page-header fade-in">
             <div class="page-header-badge">
                 <i class="bi bi-recycle"></i> Deposit Sampah
             </div>
             <div class="page-header-title">Setor Sampahmu, Raih Poinnya! ♻️</div>
             <div class="page-header-sub">Pilih jenis & berat sampah, tentukan metode pengiriman, lalu jadwalkan setoran Anda.</div>
-            <!-- Deco SVG -->
+            
             <div class="header-deco">
                 <svg viewBox="0 0 120 160" width="130" height="150">
                     <rect x="50" y="110" width="20" height="44" rx="6" fill="white"/>
@@ -732,10 +732,10 @@
         <form id="depositForm" action="/deposit" method="POST" novalidate>
             <div class="row g-4">
 
-                <!-- ── LEFT: FORM ── -->
+                
                 <div class="col-lg-8">
 
-                    <!-- STEP 1: Jenis Sampah -->
+                    
                     <div class="form-card fade-in">
                         <div class="d-flex align-items-center mb-1">
                             <span class="section-step">1</span>
@@ -744,7 +744,7 @@
                         <div class="form-card-sub">Pilih satu atau lebih jenis sampah yang ingin kamu setorkan</div>
 
                         <div class="waste-grid">
-                            <!-- Plastik -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-plastik" name="jenis_sampah[]" value="plastik">
                                 <label for="waste-plastik">
@@ -753,7 +753,7 @@
                                     <div class="waste-chip-pts">Rp 3.000/kg</div>
                                 </label>
                             </div>
-                            <!-- Kertas -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-kertas" name="jenis_sampah[]" value="kertas">
                                 <label for="waste-kertas">
@@ -762,7 +762,7 @@
                                     <div class="waste-chip-pts">Rp 1.500/kg</div>
                                 </label>
                             </div>
-                            <!-- Kaca -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-kaca" name="jenis_sampah[]" value="kaca">
                                 <label for="waste-kaca">
@@ -771,7 +771,7 @@
                                     <div class="waste-chip-pts">Rp 500/kg</div>
                                 </label>
                             </div>
-                            <!-- Logam -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-logam" name="jenis_sampah[]" value="logam">
                                 <label for="waste-logam">
@@ -780,7 +780,7 @@
                                     <div class="waste-chip-pts">Rp 5.000/kg</div>
                                 </label>
                             </div>
-                            <!-- Organik -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-organik" name="jenis_sampah[]" value="organik">
                                 <label for="waste-organik">
@@ -789,7 +789,7 @@
                                     <div class="waste-chip-pts">Rp 200/kg</div>
                                 </label>
                             </div>
-                            <!-- Elektronik -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-elektronik" name="jenis_sampah[]" value="elektronik">
                                 <label for="waste-elektronik">
@@ -798,7 +798,7 @@
                                     <div class="waste-chip-pts">Rp 8.000/kg</div>
                                 </label>
                             </div>
-                            <!-- Tekstil -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-tekstil" name="jenis_sampah[]" value="tekstil">
                                 <label for="waste-tekstil">
@@ -807,7 +807,7 @@
                                     <div class="waste-chip-pts">Rp 1.000/kg</div>
                                 </label>
                             </div>
-                            <!-- Minyak -->
+                            
                             <div class="waste-chip">
                                 <input type="checkbox" id="waste-minyak" name="jenis_sampah[]" value="minyak">
                                 <label for="waste-minyak">
@@ -819,7 +819,7 @@
                         </div>
                     </div>
 
-                    <!-- STEP 2: Estimasi Berat -->
+                    
                     <div class="form-card fade-in">
                         <div class="d-flex align-items-center mb-1">
                             <span class="section-step">2</span>
@@ -855,7 +855,7 @@
                             <span class="quick-kg-btn" data-val="50">50 kg</span>
                         </div>
 
-                        <!-- Manual input -->
+                        
                         <div class="mt-3">
                             <label class="eco-label"><i class="bi bi-pencil"></i> Input Manual (kg)</label>
                             <input type="number" class="eco-input" id="weightManual"
@@ -863,7 +863,7 @@
                         </div>
                     </div>
 
-                    <!-- STEP 3: Metode Pengiriman -->
+                    
                     <div class="form-card fade-in">
                         <div class="d-flex align-items-center mb-1">
                             <span class="section-step">3</span>
@@ -904,7 +904,7 @@
                             </div>
                         </div>
 
-                        <!-- Drop-off: Pilih Bank Sampah -->
+                        
                         <div id="dropoff-fields" class="mt-4">
                             <label class="eco-label"><i class="bi bi-geo-alt-fill"></i> Pilih Bank Sampah Terdekat</label>
                             <div class="bank-list">
@@ -947,7 +947,7 @@
                             </div>
                         </div>
 
-                        <!-- Pickup: Alamat Jemput -->
+                        
                         <div id="pickup-fields" class="mt-4">
                             <div class="mb-3">
                                 <label class="eco-label"><i class="bi bi-house-fill"></i> Alamat Penjemputan</label>
@@ -978,7 +978,7 @@
                         </div>
                     </div>
 
-                    <!-- STEP 4: Jadwal & Catatan -->
+                    
                     <div class="form-card fade-in">
                         <div class="d-flex align-items-center mb-1">
                             <span class="section-step">4</span>
@@ -1012,10 +1012,10 @@
 
                 </div>
 
-                <!-- ── RIGHT: SUMMARY & INFO ── -->
+                
                 <div class="col-lg-4">
 
-                    <!-- Harga per Jenis -->
+                    
                     <div class="info-box fade-in">
                         <div class="info-box-title"><i class="bi bi-tags-fill"></i> Harga per Jenis Sampah</div>
                         <div class="price-row">
@@ -1100,7 +1100,7 @@
                         </div>
                     </div>
 
-                    <!-- Ringkasan -->
+                    
                     <div class="info-box fade-in">
                         <div class="info-box-title"><i class="bi bi-receipt-cutoff"></i> Ringkasan Setoran</div>
                         <div class="summary-box">
@@ -1140,7 +1140,7 @@
                         </a>
                     </div>
 
-                    <!-- Tips -->
+                    
                     <div class="tip-card fade-in">
                         <div class="tip-card-title"><i class="bi bi-lightbulb-fill"></i> Tips Setoran</div>
                         <div class="tip-item">Pisahkan sampah sebelum disetor agar dinilai lebih akurat.</div>
@@ -1154,11 +1154,11 @@
             </div>
         </form>
 
-    </div><!-- /main-content -->
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-        // ── WEIGHT SLIDER ──
+        
         const slider    = document.getElementById('weightSlider');
         const weightDsp = document.getElementById('weightDisplay');
         const ptsEst    = document.getElementById('pointsEstimate');
@@ -1174,7 +1174,7 @@
             ptsEst.textContent  = '+' + pts + ' Pts';
             sumBerat.textContent = val + ' kg';
             sumPts.textContent   = '+' + pts;
-            // Update slider gradient
+            
             const pct = (Math.min(val, 100) / 100) * 100;
             slider.style.background =
                 `linear-gradient(to right, var(--primary) 0%, var(--primary) ${pct}%, #E5E7EB ${pct}%)`;
@@ -1187,7 +1187,7 @@
 
         weightMan.addEventListener('input', () => updateWeight(weightMan.value));
 
-        // Quick kg buttons
+        
         document.querySelectorAll('.quick-kg-btn').forEach(btn => {
             btn.addEventListener('click', () => {
                 document.querySelectorAll('.quick-kg-btn').forEach(b => b.classList.remove('active'));
@@ -1198,11 +1198,11 @@
             });
         });
 
-        // Set default quick button
+        
         document.querySelector('.quick-kg-btn[data-val="5"]').classList.add('active');
         updateWeight(5);
 
-        // ── DELIVERY METHOD TOGGLE ──
+        
         const pickupFields  = document.getElementById('pickup-fields');
         const dropoffFields = document.getElementById('dropoff-fields');
 
@@ -1220,7 +1220,7 @@
             });
         });
 
-        // ── JENIS SAMPAH SUMMARY ──
+        
         const namaJenis = {
             plastik: 'Plastik', kertas: 'Kertas', kaca: 'Kaca',
             logam: 'Logam', organik: 'Organik', elektronik: 'Elektronik',
@@ -1235,9 +1235,9 @@
             });
         });
 
-        // ── JADWAL SUMMARY ──
+        
         const tanggalInput = document.getElementById('tanggalInput');
-        // Set min date = today
+        
         tanggalInput.min = new Date().toISOString().split('T')[0];
         tanggalInput.addEventListener('change', updateJadwal);
         document.querySelector('select[name="jam"]').addEventListener('change', updateJadwal);

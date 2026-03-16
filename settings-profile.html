@@ -42,7 +42,7 @@
             padding-bottom: 2px;
         }
 
-        /* Hide scrollbar for tabs */
+        
         .nav-tabs::-webkit-scrollbar {
             display: none;
         }
@@ -104,7 +104,7 @@
             border-bottom: none;
         }
 
-        /* Form Controls */
+        
         .form-control-custom {
             border: 1px solid #dcdfe4;
             border-radius: 6px;
@@ -159,7 +159,7 @@
             color: white;
         }
 
-        /* Avatar Upload */
+        
         .avatar-upload {
             display: flex;
             align-items: center;
@@ -240,7 +240,7 @@
     <nav class="navbar navbar-expand-lg bg-white px-4 shadow-sm fixed-top bs-navbar">
     <div class="container-fluid">
 
-        <!-- Left Logo -->
+        
         <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
             <div
                 style="width:34px;height:34px;background:linear-gradient(135deg,#6c63ff,#2E7D32);border-radius:10px;display:flex;align-items:center;justify-content:center;">
@@ -249,39 +249,39 @@
             <span class="fw-bold" style="font-size:16px;color:#1e293b;">Bank Sampah</span>
         </a>
 
-        <!-- Center Menu -->
+        
         <div class="collapse navbar-collapse justify-content-center">
             <ul class="navbar-nav gap-4">
                 <li class="nav-item">
                     <a class="nav-link text-muted fw-semibold "
-                        href="deposit.html">Deposit Trash</a>
+                        href="deposit.html">Setor Sampah</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link text-muted fw-semibold "
-                        href="exchange.html">Exchange Points</a>
+                        href="exchange.html">Tukar Poin</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link text-muted fw-semibold "
-                        href="withdraw.html">Withdraw Money</a>
+                        href="withdraw.html">Tarik Dana</a>
                 </li>
             </ul>
         </div>
 
-        <!-- Right Side -->
+        
         <div class="d-flex align-items-center gap-3">
 
-            <!-- Search -->
+            
             <div class="search-box">
                 <i class="bi bi-search"></i>
                 <input type="text" placeholder="Search">
             </div>
 
-            <!-- Notification -->
+            
             <button class="notif-btn">
                 <i class="bi bi-bell"></i>
             </button>
 
-            <!-- Profile -->
+            
             <div class="d-flex align-items-center gap-2">
                 
                     <div class="avatar-circle">M</div>
@@ -317,7 +317,7 @@
 
 </div>
 
-            <!-- MAIN -->
+            
             <div class="main-content">
                 <div class="settings-container">
                     <div class="d-flex justify-content-between align-items-center mb-1">
@@ -356,7 +356,7 @@
                         </div>
                     </div>
 
-                    <!-- Username -->
+                    
                     <div class="settings-row row align-items-start">
                         <div class="col-md-4 mb-3 mb-md-0">
                             <div class="section-title">Username</div>
@@ -373,7 +373,7 @@
                         </div>
                     </div>
 
-                    <!-- Bio -->
+                    
                     <div class="settings-row row align-items-start">
                         <div class="col-md-4 mb-3 mb-md-0">
                             <div class="section-title">Bio</div>
@@ -386,7 +386,7 @@
                         </div>
                     </div>
 
-                    <!-- Avatar -->
+                    
                     <div class="settings-row row align-items-start">
                         <div class="col-md-4 mb-3 mb-md-0">
                             <div class="section-title">Profile photo</div>
@@ -394,14 +394,14 @@
                         </div>
                         <div class="col-md-8">
                             <div class="avatar-upload">
-                                <!-- PREVIEW -->
+                                
                                 
                                     <div id="avatarPreviewPlaceholder" class="avatar-preview">M</div>
                                     <img id="avatarPreview" src="" alt="Profile"
                                         style="width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #e5e7eb;flex-shrink:0;display:none;">
                                 
 
-                                <!-- UPLOAD FORM -->
+                                
                                 <form id="photoForm" action="/settings/profile/photo"
                                     method="POST" enctype="multipart/form-data" style="flex:1;max-width:316px;">
                                     <input type="file" id="photoInput" name="photo"
@@ -428,13 +428,13 @@
                                     </div>
                                 </form>
 
-                                <!-- DELETE (only if photo exists) -->
+                                
                                 
                             </div>
                         </div>
                     </div>
 
-                    <!-- Footer actions -->
+                    
                     <div class="row mt-4 pt-3" style="border-top: 1px solid #eaeaea;">
                         <div class="col-12 d-flex justify-content-end">
                             <button class="btn btn-cancel">Cancel</button>
@@ -477,7 +477,7 @@
                     if (photoInput.files[0]) showPreview(photoInput.files[0]);
                 });
 
-                // Drag & drop
+                
                 uploadArea.addEventListener('dragover', e => {
                     e.preventDefault();
                     uploadArea.style.borderColor = '#2E7D32';
@@ -491,7 +491,7 @@
                     e.preventDefault();
                     const file = e.dataTransfer.files[0];
                     if (file) {
-                        // Set file to input via DataTransfer
+                        
                         const dt = new DataTransfer();
                         dt.items.add(file);
                         photoInput.files = dt.files;
@@ -506,7 +506,7 @@
                     uploadHint.style.display = 'block';
                     uploadArea.style.borderColor = '#dcdfe4';
                     uploadArea.style.background  = '#fafafa';
-                    // Restore original preview
+                    
                     
                         if (preview) { preview.src = ''; preview.style.display = 'none'; }
                         if (placeholder) placeholder.style.display = 'flex';
